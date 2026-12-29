@@ -24,6 +24,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`5dbfff3`](https://github.com/stdlib-js/stdlib/commit/5dbfff3ff9ce3e591df200b05db08d3a3d0e7e31) - **chore:** clean-up [(#18019)](https://github.com/stdlib-js/stdlib/pull/18019) _(by Philipp Burckhardt)_
 -   [`04be480`](https://github.com/stdlib-js/stdlib/commit/04be480747bd04b661d7c6c55f505de217d60b70) - **docs:** improve doctests for ndarray instances in `ndarray/to-fancy` [(#17841)](https://github.com/stdlib-js/stdlib/pull/17841) _(by Kanika Sharma, Athan Reines)_
 -   [`99bc6bd`](https://github.com/stdlib-js/stdlib/commit/99bc6bd767f1846de3bca0d5d8577bed6d38a044) - **docs:** fix comment typo [(#17982)](https://github.com/stdlib-js/stdlib/pull/17982) _(by Philipp Burckhardt)_
 -   [`fdbc822`](https://github.com/stdlib-js/stdlib/commit/fdbc82241f30438af95d53f451c1c4cd4523859f) - **chore:** remove unnecessary `format` calls [(#14520)](https://github.com/stdlib-js/stdlib/pull/14520) _(by Philipp Burckhardt)_
